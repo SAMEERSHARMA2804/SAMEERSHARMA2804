@@ -141,6 +141,25 @@ I'm passionate about transforming ideas into intelligent software that creates r
 
 <!-- ========================= FEATURED PROJECTS ========================= -->
 
+# 🚀 Project Portfolio
+
+The repositories below are the source code for my projects. Live demo links will be added only after each deployment is online and verified.
+
+| Project | GitHub Repository | Live Demo |
+|---|---|---|
+| SmartBus AI | [Source](https://github.com/SAMEERSHARMA2804/SmartBus-AI-Intelligent-Bus-Recommendation-System) | Deployment pending |
+| PromptShield+ | [Source](https://github.com/SAMEERSHARMA2804/PromptShield-plus) | Deployment pending |
+| Research Navigator | [Source](https://github.com/SAMEERSHARMA2804/Research-Navigator) | Deployment pending |
+| Stoxify | [Source](https://github.com/SAMEERSHARMA2804/Stoxify) | Deployment pending |
+| AgroVerse-X | [Source](https://github.com/SAMEERSHARMA2804/Project-AgroVerse-X-Sustainable-Farming-AI) | Deployment pending |
+| AI Career Path Recommender | [Source](https://github.com/SAMEERSHARMA2804/AI-path-recommender) | Deployment pending |
+| MedGuardAI | [Source](https://github.com/SAMEERSHARMA2804/MedGuardAI) | Deployment pending |
+| GridFlow | [Source](https://github.com/SAMEERSHARMA2804/GridFlow-Industrial-Peak-Load-Energy-Demand-Forecaster) | Deployment pending |
+| EcoYield | [Source](https://github.com/SAMEERSHARMA2804/EcoYield-Multi-Region-Renewable-Energy-Generation-Forecaster) | Deployment pending |
+| Quant Event Metrics Framework | [Source](https://github.com/SAMEERSHARMA2804/Quant-Event-Metrics-Framework) | Notebook / code project |
+
+---
+
 # 🚀 Featured Projects
 
 <table>
