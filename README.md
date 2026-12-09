@@ -24,6 +24,10 @@ Building intelligent systems that solve real-world problems through AI, Machine 
 
 </p>
 
+
+<p align="center">
+🌐 **Portfolio:** [View my projects and demos](https://sameer-project-portfolio.vercel.app)
+</p>
 ---
 
 ## 👨‍💻 About Me
