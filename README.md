@@ -1,294 +1,67 @@
-<!-- ========================= HERO SECTION ========================= -->
+# Hi, I'm Sameer Sharma 👋
 
-<h1 align="center">Hi 👋, I'm Sameer Sharma</h1>
+**AI / Machine Learning | Data Science | Software Engineering**
 
-<h3 align="center">
-Artificial Intelligence • Machine Learning • Data Science
-</h3>
+B.Tech student in Computer Science and Engineering (Data Science) at **Manipal Institute of Technology, Bengaluru**.
 
-<p align="center">
-🎓 B.Tech CSE (Data Science) | Manipal Institute of Technology Bengaluru
-</p>
+I build practical applications that combine machine learning, data, backend engineering, and generative AI. I enjoy taking a problem from data exploration and model development through to an application people can use.
 
-<p align="center">
-💼 Data & Machine Learning Intern @ Paytm
-</p>
-
-<p align="center">
-Building intelligent systems that solve real-world problems through AI, Machine Learning and Data.
-</p>
-
-<p align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&duration=3500&pause=1000&color=00D8FF&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+Engineer;Machine+Learning+Enthusiast;Building+AI+Products;Data+Science+Explorer;Always+Learning+Always+Building" />
-
-</p>
-
-
-<p align="center">
-🌐 **Portfolio:** [View my projects and demos](https://sameer-project-portfolio.vercel.app)
-</p>
----
-
-## 👨‍💻 About Me
-
-I'm **Sameer Sharma**, a Computer Science Engineering (Data Science) student at **Manipal Institute of Technology Bengaluru**.
-
-Currently working as a **Data & Machine Learning Intern at Paytm**, where I contribute to data-driven solutions and machine learning workflows.
-
-I enjoy building intelligent applications using **Machine Learning**, **Artificial Intelligence**, **Backend Engineering**, **Data Analytics**, and **FastAPI**.
-
-I'm passionate about transforming ideas into intelligent software that creates real-world impact. I enjoy learning new technologies, collaborating with teams, and continuously improving as an engineer.
+[Portfolio](https://sameer-project-portfolio.vercel.app) · [GitHub](https://github.com/SAMEERSHARMA2804)
 
 ---
 
-## 🚀 Current Focus
+## About
 
-- 🤖 Building production-ready AI applications
-- 📊 Machine Learning & Data Analytics
-- ⚡ FastAPI Backend Development
-- 🧠 Deep Learning & Generative AI
-- ☁️ AWS Cloud & MLOps
-- 💻 Data Structures & Algorithms
+- 🎓 Computer Science & Engineering (Data Science)
+- 💼 Data & Machine Learning internship experience, including Paytm
+- 🤖 Interested in applied ML, NLP, RAG, and AI application security
+- ⚙️ Enjoy building APIs and full-stack applications around data and models
+- 🌱 Currently strengthening cloud, MLOps, system design, and software engineering fundamentals
 
----
+## Featured projects
 
-## 💼 Experience
-
-### 🚀 Data & Machine Learning Intern
-**Paytm**
-
-- Working on data-driven solutions and machine learning workflows.
-- Building scalable data pipelines and analytics solutions.
-- Collaborating on real-world engineering problems.
-
----
-
-### 🤖 AI & Machine Learning Intern
-**Brainwave Matrix Solutions**
-
-- Developed machine learning models.
-- Worked on predictive analytics and data preprocessing.
-- Improved practical understanding of ML workflows.
-
----
-
-
-
-<!-- ========================= HERO SECTION END ========================= -->
-
-
-
-<!-- ========================= TECH STACK ========================= -->
-
-# 🛠️ Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,fastapi,docker,git,github,mysql,postgres,mongodb,aws,vscode,jupyter,c,cpp,java" />
-
-</p>
-
----
-
-# 💻 Machine Learning & Data Science
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge"/>
-
-</p>
-
----
-
-# ⚙️ Tools & Platforms
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-
-</p>
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SAMEERSHARMA2804&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAMEERSHARMA2804&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-
-<!-- ========================= END ========================= -->
-
-
-<!-- ========================= FEATURED PROJECTS ========================= -->
-
-# 🚀 Project Portfolio
-
-The repositories below are the source code for my projects. Live demo links will be added only after each deployment is online and verified.
-
-| Project | GitHub Repository | Live Demo |
+| Project | What it does | Technologies |
 |---|---|---|
-| SmartBus AI | [Source](https://github.com/SAMEERSHARMA2804/SmartBus-AI-Intelligent-Bus-Recommendation-System) | Deployment pending |
-| PromptShield+ | [Source](https://github.com/SAMEERSHARMA2804/PromptShield-plus) | Deployment pending |
-| Research Navigator | [Source](https://github.com/SAMEERSHARMA2804/Research-Navigator) | Deployment pending |
-| Stoxify | [Source](https://github.com/SAMEERSHARMA2804/Stoxify) | Deployment pending |
-| AgroVerse-X | [Source](https://github.com/SAMEERSHARMA2804/Project-AgroVerse-X-Sustainable-Farming-AI) | Deployment pending |
-| AI Career Path Recommender | [Source](https://github.com/SAMEERSHARMA2804/AI-path-recommender) | Deployment pending |
-| MedGuardAI | [Source](https://github.com/SAMEERSHARMA2804/MedGuardAI) | Deployment pending |
-| GridFlow | [Source](https://github.com/SAMEERSHARMA2804/GridFlow-Industrial-Peak-Load-Energy-Demand-Forecaster) | Deployment pending |
-| EcoYield | [Source](https://github.com/SAMEERSHARMA2804/EcoYield-Multi-Region-Renewable-Energy-Generation-Forecaster) | Deployment pending |
-| Quant Event Metrics Framework | [Source](https://github.com/SAMEERSHARMA2804/Quant-Event-Metrics-Framework) | Notebook / code project |
+| [Research Navigator](https://github.com/SAMEERSHARMA2804/Research-Navigator) | Citation-aware research assistant that combines semantic retrieval with PageRank-based citation re-ranking and grounded answers. | Python, Streamlit, RAG, sentence-transformers, NetworkX, Claude API |
+| [PromptShield+](https://github.com/SAMEERSHARMA2804/PromptShield-plus) | Experimental hybrid approach to identifying prompt injection, jailbreak, adversarial, and benign prompts. | Python, NLP, scikit-learn |
+| [SmartBus AI](https://github.com/SAMEERSHARMA2804/SmartBus-AI-Intelligent-Bus-Recommendation-System) | Demonstration app for sample Bengaluru routes with ML-based ETA and crowd-level estimates. | Python, scikit-learn, FastAPI, Streamlit |
+| [Stoxify](https://github.com/SAMEERSHARMA2804/Stoxify) | Full-stack stock exploration and preference-aware recommendation platform. | React, TypeScript, Express, PostgreSQL |
+| [MedGuardAI](https://github.com/SAMEERSHARMA2804/MedGuardAI) | Explainable ML demo for heart-disease risk prediction. | Python, scikit-learn, SHAP, Streamlit |
+| [AI Career Path Recommender](https://github.com/SAMEERSHARMA2804/AI-path-recommender) | Resume-based career-role suggestions using TF-IDF and cosine similarity. | Python, NLP, Streamlit |
+
+> Project status, datasets, and limitations are documented in the individual repositories. These projects are portfolio and learning work; they should not be treated as production or clinical systems.
+
+## Technical skills
+
+**Languages:** Python, SQL, Java, C, C++
+
+**Machine learning & data:** scikit-learn, pandas, NumPy, XGBoost, NLP, model evaluation, data visualization
+
+**AI engineering:** RAG concepts, embeddings, semantic search, prompt engineering, LLM application development
+
+**Backend & web:** FastAPI, Flask, Streamlit, React, TypeScript, Node.js, Express
+
+**Databases & tools:** PostgreSQL, MySQL, MongoDB, Git, GitHub, Docker, Jupyter
+
+## Experience
+
+- **Data & Machine Learning Intern — Paytm**
+- **AI & Machine Learning Intern — Brainwave Matrix Solutions**
+
+I value clear problem definitions, reproducible experiments, honest evaluation, readable code, and documentation that helps another developer run a project.
+
+## Certifications
+
+- Microsoft AI & Machine Learning Engineering Professional Certificate
+- IBM Data Science Professional Certificate
+- IBM Data Analyst Professional Certificate
+- Generative AI for Everyone — DeepLearning.AI
+
+## Connect
+
+- 🌐 [Portfolio](https://sameer-project-portfolio.vercel.app)
+- 💻 [GitHub repositories](https://github.com/SAMEERSHARMA2804?tab=repositories)
 
 ---
 
-# 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🚌 Smart Bus AI
-An AI-powered smart public transportation recommendation system that predicts ETA, crowd density, and optimal routes to improve the commuting experience.
-
-**Tech:** Python • Machine Learning • FastAPI • SQL
-
-</td>
-
-<td width="50%">
-
-### 🛡️ Prompt Shield Plus
-A hybrid NLP-based security system designed to detect adversarial prompts and prompt injection attacks for safer AI applications.
-
-**Tech:** Python • NLP • Scikit-learn • FastAPI
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🎯 AI Career Path Recommender
-A personalized career recommendation platform that analyzes user skills and interests using NLP to suggest suitable career paths.
-
-**Tech:** Python • NLP • Machine Learning
-
-</td>
-
-<td width="50%">
-
-### 📊 Telecom Churn Prediction
-An end-to-end machine learning pipeline for predicting customer churn with data preprocessing, model training, and deployment.
-
-**Tech:** Python • XGBoost • FastAPI
-
-</td>
-</tr>
-</table>
-
----
-
-# 📜 Certifications
-
-🏅 Microsoft AI & Machine Learning Engineering Specialization
-
-🏅 IBM Data Science Professional Certificate
-
-🏅 IBM Data Analyst Professional Certificate
-
----
-
-# 🏆 Achievements
-
-🥇 Data & Machine Learning Intern @ Paytm
-
-🏅 Executive Member — ACM Student Chapter
-
-🏅 General Secretary — SDIB Club
-
-🏅 Finalist in multiple technical competitions and hackathons
-
----
-
-# 🌱 Currently Learning
-
-- 🤖 Large Language Models (LLMs)
-- ⚡ Retrieval-Augmented Generation (RAG)
-- ☁️ AWS Cloud
-- 🐳 Docker & Kubernetes
-- 📈 MLOps
-- 🏗️ System Design
-
----
-
-# 🎯 2026 Goals
-
-✅ Build production-ready AI applications
-
-✅ Contribute to Open Source
-
-✅ Publish impactful Machine Learning projects
-
-✅ Strengthen Data Structures & Algorithms
-
-✅ Secure a Software Development / Machine Learning Engineer role
-
----
-
-# 📈 GitHub Journey
-
-```text
-2024  ███████░░░░ Started exploring AI & Data Science
-
-2025  ███████████ Built real-world ML projects
-
-2026  █████████████ Internship @ Paytm • Open Source • Placements
-```
-
----
-
-# 💡 Philosophy
-
-> **"I enjoy building intelligent software that solves real-world problems through curiosity, consistency, and continuous learning."**
-
----
-
-
-
-
-
-<h3 align="center">
-⭐ Thanks for visiting my profile!
-</h3>
-
-<p align="center">
-If you find my work interesting, feel free to explore my repositories, connect with me, or collaborate on exciting AI and Machine Learning projects.
-</p>
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
-</p>
-
-<!-- ========================= END OF PROFILE ========================= -->
+*Thanks for visiting. Feel free to explore the projects and open an issue if you have feedback or ideas.*
