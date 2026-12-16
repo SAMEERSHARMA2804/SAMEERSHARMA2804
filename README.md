@@ -22,12 +22,12 @@ I build practical applications that combine machine learning, data, backend engi
 
 | Project | What it does | Technologies |
 |---|---|---|
-| [Research Navigator](https://github.com/SAMEERSHARMA2804/Research-Navigator) | Citation-aware research assistant that combines semantic retrieval with PageRank-based citation re-ranking and grounded answers. | Python, Streamlit, RAG, sentence-transformers, NetworkX, Claude API |
-| [PromptShield+](https://github.com/SAMEERSHARMA2804/PromptShield-plus) | Experimental hybrid approach to identifying prompt injection, jailbreak, adversarial, and benign prompts. | Python, NLP, scikit-learn |
-| [SmartBus AI](https://github.com/SAMEERSHARMA2804/SmartBus-AI-Intelligent-Bus-Recommendation-System) | Demonstration app for sample Bengaluru routes with ML-based ETA and crowd-level estimates. | Python, scikit-learn, FastAPI, Streamlit |
+| [Research Navigator](https://github.com/SAMEERSHARMA2804/Research-Navigator) | Citation-aware research assistant combining semantic retrieval, PageRank-based citation re-ranking, and grounded answers. | Python, Streamlit, RAG, sentence-transformers, NetworkX, Claude API |
+| [PromptShield+](https://github.com/SAMEERSHARMA2804/PromptShield-plus) | Educational prompt-classification demo for benign and potentially malicious inputs, with clearly documented limitations. | Python, NLP, scikit-learn |
+| [SmartBus AI](https://github.com/SAMEERSHARMA2804/SmartBus-AI-Intelligent-Bus-Recommendation-System) | Bengaluru bus-route demo with machine-learning-based ETA and crowd-level estimates using sample data. | Python, scikit-learn, FastAPI, Streamlit |
 | [Stoxify](https://github.com/SAMEERSHARMA2804/Stoxify) | Full-stack stock exploration and preference-aware recommendation platform. | React, TypeScript, Express, PostgreSQL |
-| [MedGuardAI](https://github.com/SAMEERSHARMA2804/MedGuardAI) | Explainable ML demo for heart-disease risk prediction. | Python, scikit-learn, SHAP, Streamlit |
-| [AI Career Path Recommender](https://github.com/SAMEERSHARMA2804/AI-path-recommender) | Resume-based career-role suggestions using TF-IDF and cosine similarity. | Python, NLP, Streamlit |
+| [AgroVerse-X](https://github.com/SAMEERSHARMA2804/Project-AgroVerse-X-Sustainable-Farming-AI) | Crop-yield prediction and sustainability dashboard; simulated NDVI and rainfall visuals are labelled as simulations. | Python, Streamlit, scikit-learn, Plotly |
+| [GridFlow](https://github.com/SAMEERSHARMA2804/GridFlow-Industrial-Peak-Load-Energy-Demand-Forecaster) | Time-series learning project comparing LSTM and GRU models for hourly electricity-consumption forecasting. | Python, PyTorch, LSTM, GRU, time series |
 
 > Project status, datasets, and limitations are documented in the individual repositories. These projects are portfolio and learning work; they should not be treated as production or clinical systems.
 
